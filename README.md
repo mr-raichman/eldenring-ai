@@ -1,4 +1,4 @@
-# Elden Ring AI (B.L.O.R.B)
+# Elden Ring AI (B.L.O.R.B.)
 
 A level one Vagabond with a sword, no shield and no summons, learning to fight **Margit, The
 Fell Omen** by watching the screen.
